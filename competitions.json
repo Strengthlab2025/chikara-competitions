@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-11-23",
+ "updated": "2026-11-30",
  "comps": [
   {
    "name": "FinalRep ASIAS 26",
@@ -448,7 +448,7 @@
    "fed": "fnsl",
    "start": "2026-12-05",
    "end": "2026-12-05",
-   "city": "Tremblay-en-France",
+   "city": "Sevran",
    "country": "FR",
    "url": "https://fnsl.fr/adhesion",
    "price": "Adhésion FNSL athlète : 150 €/an (coach : 30 €/an)",
@@ -457,7 +457,15 @@
    "inscription": "1. Prendre l’adhésion FNSL. 2. Remplir le formulaire de qualification, avec vidéos, quand la FNSL l’annonce. Dates pas encore publiées.",
    "results": "En direct dans l’application FinalRep, puis sur OpenStreetlifting après la compétition.",
    "resultsU": "https://app.final-rep.com/",
-   "instaU": "https://www.instagram.com/fnsl__/"
+   "instaU": "https://www.instagram.com/fnsl__/",
+   "venue": "Gymnase Maurice-Baquet, 93270 Sevran",
+   "news": [
+    {
+     "d": "2026-11-30",
+     "t": "Lieu indiqué au calendrier officiel de la FNSL : gymnase Maurice-Baquet à Sevran.",
+     "u": "https://fnsl.fr/competitions"
+    }
+   ]
   },
   {
    "name": "OSL 3 - UK",
@@ -509,7 +517,7 @@
    "fed": "fnsl",
    "start": "2026-12-06",
    "end": "2026-12-06",
-   "city": "Tremblay-en-France",
+   "city": "Sevran",
    "country": "FR",
    "url": "https://fnsl.fr/adhesion",
    "price": "Adhésion FNSL athlète : 150 €/an (coach : 30 €/an)",
@@ -529,8 +537,14 @@
      "d": "2026-11-19",
      "t": "Pull-up Only : 50 athlètes sélectionnés (38 hommes, 12 femmes). Liste par catégorie sur le compte Instagram de la FNSL.",
      "u": "https://www.instagram.com/fnsl__/p/Df6sZqMji2A/"
+    },
+    {
+     "d": "2026-11-30",
+     "t": "Lieu indiqué au calendrier officiel de la FNSL : gymnase Maurice-Baquet à Sevran.",
+     "u": "https://fnsl.fr/competitions"
     }
-   ]
+   ],
+   "venue": "Gymnase Maurice-Baquet, 93270 Sevran"
   },
   {
    "osl": "fnsl-regionale-auvergne-rhone-alpes-2027",
