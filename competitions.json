@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-01",
+ "updated": "2026-12-03",
  "comps": [
   {
    "name": "FinalRep ASIAS 26",
@@ -260,6 +260,164 @@
      "d": "2026-11-19",
      "t": "Liste des athlètes et horaires publiés : toute la compétition a lieu le samedi 5 décembre (pas de dimanche). Pesée à 7 h pour le matin, à 12 h 30 pour l’après-midi.",
      "u": "https://www.instagram.com/bslc._/p/Df_29G0kSYc/"
+    }
+   ],
+   "competitors": [
+    {
+     "n": "Alane Preser",
+     "c": "-80 kg"
+    },
+    {
+     "n": "Siméon Lefevre",
+     "c": "-80 kg"
+    },
+    {
+     "n": "Oscar Carrillo",
+     "c": "-80 kg"
+    },
+    {
+     "n": "Ben Ninyshu",
+     "c": "-80 kg"
+    },
+    {
+     "n": "Tarik Wariach",
+     "c": "-80 kg"
+    },
+    {
+     "n": "Sarmeegan Sabesan",
+     "c": "-87 kg"
+    },
+    {
+     "n": "Swan Gozim",
+     "c": "-87 kg"
+    },
+    {
+     "n": "Louis De Gruyter",
+     "c": "-87 kg"
+    },
+    {
+     "n": "Julien Mastrogiovanni",
+     "c": "-87 kg"
+    },
+    {
+     "n": "Clément Naulleau",
+     "c": "-87 kg"
+    },
+    {
+     "n": "Benjamin Brepoels",
+     "c": "-87 kg"
+    },
+    {
+     "n": "Gabriel Baeck",
+     "c": "-66 kg"
+    },
+    {
+     "n": "Hugo Jacquet",
+     "c": "-66 kg"
+    },
+    {
+     "n": "Hajjaji Jabir El",
+     "c": "-66 kg"
+    },
+    {
+     "n": "Alexander Debruyne",
+     "c": "-66 kg"
+    },
+    {
+     "n": "Reza Javadian",
+     "c": "-66 kg"
+    },
+    {
+     "n": "Tomy Truong",
+     "c": "-66 kg"
+    },
+    {
+     "n": "Gaetan Coquelet",
+     "c": "-66 kg"
+    },
+    {
+     "n": "Idamre Ayman",
+     "c": "-66 kg"
+    },
+    {
+     "n": "Amine Alaanaya",
+     "c": "-66 kg"
+    },
+    {
+     "n": "Pierre Van Wonterghem",
+     "c": "-101 kg"
+    },
+    {
+     "n": "Matteo Pellizzari",
+     "c": "-73 kg"
+    },
+    {
+     "n": "Abdellah Ajaji",
+     "c": "-73 kg"
+    },
+    {
+     "n": "Rayan Mahmoudi",
+     "c": "-73 kg"
+    },
+    {
+     "n": "Noah Farci",
+     "c": "-73 kg"
+    },
+    {
+     "n": "Seppe Daelemans",
+     "c": "-73 kg"
+    },
+    {
+     "n": "Millo Soquay",
+     "c": "-73 kg"
+    },
+    {
+     "n": "Julian Linssen",
+     "c": "-73 kg"
+    },
+    {
+     "n": "Marro Enrico",
+     "c": "-73 kg"
+    },
+    {
+     "n": "Maxime Taibi",
+     "c": "-73 kg"
+    },
+    {
+     "n": "Silvan Beckers",
+     "c": "-73 kg"
+    },
+    {
+     "n": "Zoé Pascoli",
+     "c": "F-52 kg"
+    },
+    {
+     "n": "Flo Van Eeckhout",
+     "c": "F-52 kg"
+    },
+    {
+     "n": "Clara Pasquier",
+     "c": "F-57 kg"
+    },
+    {
+     "n": "Karen Govaert",
+     "c": "F-57 kg"
+    },
+    {
+     "n": "Aurore Fave",
+     "c": "F-70 kg"
+    },
+    {
+     "n": "Cassie Clerbois",
+     "c": "F-70 kg"
+    },
+    {
+     "n": "Eva Munoz Salamanca",
+     "c": "F-70 kg"
+    },
+    {
+     "n": "Phoebe Van Loy",
+     "c": "F-70 kg"
     }
    ]
   },
