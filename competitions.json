@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-03",
+ "updated": "2026-12-07",
  "comps": [
   {
    "name": "FinalRep ASIAS 26",
@@ -261,164 +261,6 @@
      "t": "Liste des athlètes et horaires publiés : toute la compétition a lieu le samedi 5 décembre (pas de dimanche). Pesée à 7 h pour le matin, à 12 h 30 pour l’après-midi.",
      "u": "https://www.instagram.com/bslc._/p/Df_29G0kSYc/"
     }
-   ],
-   "competitors": [
-    {
-     "n": "Alane Preser",
-     "c": "-80 kg"
-    },
-    {
-     "n": "Siméon Lefevre",
-     "c": "-80 kg"
-    },
-    {
-     "n": "Oscar Carrillo",
-     "c": "-80 kg"
-    },
-    {
-     "n": "Ben Ninyshu",
-     "c": "-80 kg"
-    },
-    {
-     "n": "Tarik Wariach",
-     "c": "-80 kg"
-    },
-    {
-     "n": "Sarmeegan Sabesan",
-     "c": "-87 kg"
-    },
-    {
-     "n": "Swan Gozim",
-     "c": "-87 kg"
-    },
-    {
-     "n": "Louis De Gruyter",
-     "c": "-87 kg"
-    },
-    {
-     "n": "Julien Mastrogiovanni",
-     "c": "-87 kg"
-    },
-    {
-     "n": "Clément Naulleau",
-     "c": "-87 kg"
-    },
-    {
-     "n": "Benjamin Brepoels",
-     "c": "-87 kg"
-    },
-    {
-     "n": "Gabriel Baeck",
-     "c": "-66 kg"
-    },
-    {
-     "n": "Hugo Jacquet",
-     "c": "-66 kg"
-    },
-    {
-     "n": "Hajjaji Jabir El",
-     "c": "-66 kg"
-    },
-    {
-     "n": "Alexander Debruyne",
-     "c": "-66 kg"
-    },
-    {
-     "n": "Reza Javadian",
-     "c": "-66 kg"
-    },
-    {
-     "n": "Tomy Truong",
-     "c": "-66 kg"
-    },
-    {
-     "n": "Gaetan Coquelet",
-     "c": "-66 kg"
-    },
-    {
-     "n": "Idamre Ayman",
-     "c": "-66 kg"
-    },
-    {
-     "n": "Amine Alaanaya",
-     "c": "-66 kg"
-    },
-    {
-     "n": "Pierre Van Wonterghem",
-     "c": "-101 kg"
-    },
-    {
-     "n": "Matteo Pellizzari",
-     "c": "-73 kg"
-    },
-    {
-     "n": "Abdellah Ajaji",
-     "c": "-73 kg"
-    },
-    {
-     "n": "Rayan Mahmoudi",
-     "c": "-73 kg"
-    },
-    {
-     "n": "Noah Farci",
-     "c": "-73 kg"
-    },
-    {
-     "n": "Seppe Daelemans",
-     "c": "-73 kg"
-    },
-    {
-     "n": "Millo Soquay",
-     "c": "-73 kg"
-    },
-    {
-     "n": "Julian Linssen",
-     "c": "-73 kg"
-    },
-    {
-     "n": "Marro Enrico",
-     "c": "-73 kg"
-    },
-    {
-     "n": "Maxime Taibi",
-     "c": "-73 kg"
-    },
-    {
-     "n": "Silvan Beckers",
-     "c": "-73 kg"
-    },
-    {
-     "n": "Zoé Pascoli",
-     "c": "F-52 kg"
-    },
-    {
-     "n": "Flo Van Eeckhout",
-     "c": "F-52 kg"
-    },
-    {
-     "n": "Clara Pasquier",
-     "c": "F-57 kg"
-    },
-    {
-     "n": "Karen Govaert",
-     "c": "F-57 kg"
-    },
-    {
-     "n": "Aurore Fave",
-     "c": "F-70 kg"
-    },
-    {
-     "n": "Cassie Clerbois",
-     "c": "F-70 kg"
-    },
-    {
-     "n": "Eva Munoz Salamanca",
-     "c": "F-70 kg"
-    },
-    {
-     "n": "Phoebe Van Loy",
-     "c": "F-70 kg"
-    }
    ]
   },
   {
@@ -462,269 +304,7 @@
    "schedule": "Dimanche 6 décembre. Matin, squat : 10 h 30-12 h 50 (groupe 1 : femmes, -66, -73 ; groupe 2 : -80, -87, -94, -101, +101). Après-midi, traction : 13 h-16 h (groupe 1 : -80 ; groupe 2 : -52, -57, -66, -70 ; groupe 3 : -63, -73 ; groupe 4 : -87, -94, -101, +70). Podiums à 16 h 30.",
    "scheduleU": "https://www.instagram.com/fnsl__/p/DgPlEC-kTEp/",
    "weighIn": "Dimanche 6 décembre : 9 h-10 h 30 ou 11 h-12 h 30. Une seule pesée, sur le créneau de son choix (samedi ou dimanche), même si on fait plusieurs épreuves.",
-   "weighInU": "https://www.instagram.com/fnsl__/p/DgPlEC-kTEp/",
-   "competitors": [
-    {
-     "n": "Oriane Corral",
-     "c": "F-52 kg (traction)"
-    },
-    {
-     "n": "Feriel Mesrour",
-     "c": "F-52 kg (traction)"
-    },
-    {
-     "n": "Coralie Goedaer Dupas",
-     "c": "F-57 kg (traction, squat)"
-    },
-    {
-     "n": "Élodie Lassus",
-     "c": "F-57 kg (traction)"
-    },
-    {
-     "n": "Adrianna Rolland",
-     "c": "F-57 kg (traction, squat)"
-    },
-    {
-     "n": "Fanny Drapier",
-     "c": "F-63 kg (traction)"
-    },
-    {
-     "n": "Emie Echevarria",
-     "c": "F-63 kg (traction, squat)"
-    },
-    {
-     "n": "Fanny Guy",
-     "c": "F-63 kg (traction)"
-    },
-    {
-     "n": "Marion Trubert",
-     "c": "F-63 kg (traction)"
-    },
-    {
-     "n": "Flavie Legrand",
-     "c": "F-70 kg (traction, squat)"
-    },
-    {
-     "n": "Flora Martins Lopes Da Silva",
-     "c": "F-70 kg (traction)"
-    },
-    {
-     "n": "Marie Vouters",
-     "c": "F+70 kg (traction, squat)"
-    },
-    {
-     "n": "Hugo Butez",
-     "c": "-66 kg (traction)"
-    },
-    {
-     "n": "Gabin Gaignet",
-     "c": "-66 kg (traction)"
-    },
-    {
-     "n": "Adem Haji",
-     "c": "-66 kg (traction)"
-    },
-    {
-     "n": "Sisomoliya Hing",
-     "c": "-66 kg (traction)"
-    },
-    {
-     "n": "Adelin Pompeigne",
-     "c": "-66 kg (traction)"
-    },
-    {
-     "n": "Leny Scillia Donatiello",
-     "c": "-66 kg (traction)"
-    },
-    {
-     "n": "Emeric Stepczak",
-     "c": "-66 kg (traction)"
-    },
-    {
-     "n": "Badr Abaz",
-     "c": "-73 kg (traction)"
-    },
-    {
-     "n": "Hugo Bastos",
-     "c": "-73 kg (traction)"
-    },
-    {
-     "n": "Yahia Benabderrahmane",
-     "c": "-73 kg (traction)"
-    },
-    {
-     "n": "Omar Bop",
-     "c": "-73 kg (traction)"
-    },
-    {
-     "n": "Thomas Dechamps",
-     "c": "-73 kg (traction, squat)"
-    },
-    {
-     "n": "Loan Esteban",
-     "c": "-73 kg (traction)"
-    },
-    {
-     "n": "Matthias Gisselbrecht",
-     "c": "-73 kg (traction, squat)"
-    },
-    {
-     "n": "Tom Guilpin",
-     "c": "-73 kg (traction, squat)"
-    },
-    {
-     "n": "Eléo Rossignol",
-     "c": "-73 kg (traction)"
-    },
-    {
-     "n": "Manoah Beral",
-     "c": "-80 kg (traction)"
-    },
-    {
-     "n": "Carl Caupenne",
-     "c": "-80 kg (traction)"
-    },
-    {
-     "n": "Ethan Guillaume",
-     "c": "-80 kg (traction)"
-    },
-    {
-     "n": "Constantin Guzun",
-     "c": "-80 kg (traction)"
-    },
-    {
-     "n": "Alann Haus",
-     "c": "-80 kg (traction, squat)"
-    },
-    {
-     "n": "Maxime Houel",
-     "c": "-80 kg (traction)"
-    },
-    {
-     "n": "Mickael Jean-Louis",
-     "c": "-80 kg (traction)"
-    },
-    {
-     "n": "Romann Lecuyer",
-     "c": "-80 kg (traction)"
-    },
-    {
-     "n": "Josue Makaya",
-     "c": "-80 kg (traction)"
-    },
-    {
-     "n": "Ulysse Nzounbet Dibakto",
-     "c": "-80 kg (traction)"
-    },
-    {
-     "n": "Jason Osseyi-Doh",
-     "c": "-80 kg (traction)"
-    },
-    {
-     "n": "Gauthier Paczek",
-     "c": "-80 kg (traction)"
-    },
-    {
-     "n": "Ai Van Vuillemin",
-     "c": "-80 kg (traction)"
-    },
-    {
-     "n": "Romaric Agbegninou",
-     "c": "-87 kg (traction)"
-    },
-    {
-     "n": "Reynald Bonbois",
-     "c": "-87 kg (traction, squat)"
-    },
-    {
-     "n": "Théo Couespel",
-     "c": "-87 kg (traction)"
-    },
-    {
-     "n": "Steven Mardemoutou",
-     "c": "-87 kg (traction)"
-    },
-    {
-     "n": "Yanis Regent",
-     "c": "-87 kg (traction)"
-    },
-    {
-     "n": "Alex Seguin",
-     "c": "-94 kg (traction)"
-    },
-    {
-     "n": "Alexandre Brissieux",
-     "c": "-101 kg (traction)"
-    },
-    {
-     "n": "Jonathan Florent",
-     "c": "-101 kg (traction)"
-    },
-    {
-     "n": "Mohamed Ghezal",
-     "c": "-101 kg (traction, squat)"
-    },
-    {
-     "n": "Alionaa Magnani",
-     "c": "F-52 kg (squat)"
-    },
-    {
-     "n": "Alice Couque",
-     "c": "F-63 kg (squat)"
-    },
-    {
-     "n": "Swann Nguyen",
-     "c": "F-63 kg (squat)"
-    },
-    {
-     "n": "Chloé Rossignol",
-     "c": "F-63 kg (squat)"
-    },
-    {
-     "n": "Maëlle Vioulac",
-     "c": "F-63 kg (squat)"
-    },
-    {
-     "n": "Axel Quéti",
-     "c": "-66 kg (squat)"
-    },
-    {
-     "n": "Alexis Alle",
-     "c": "-73 kg (squat)"
-    },
-    {
-     "n": "Yannis Cabald",
-     "c": "-80 kg (squat)"
-    },
-    {
-     "n": "Sofiane El Kouradi",
-     "c": "-87 kg (squat)"
-    },
-    {
-     "n": "Louis Gedeon Kole",
-     "c": "-87 kg (squat)"
-    },
-    {
-     "n": "Timothée Merandon",
-     "c": "-87 kg (squat)"
-    },
-    {
-     "n": "Floran Dewez",
-     "c": "-94 kg (squat)"
-    },
-    {
-     "n": "Sébastien Guyot",
-     "c": "-94 kg (squat)"
-    },
-    {
-     "n": "Aghiles Hamiti",
-     "c": "-101 kg (squat)"
-    },
-    {
-     "n": "Marc Yeurc'h",
-     "c": "+101 kg (squat)"
-    }
-   ]
+   "weighInU": "https://www.instagram.com/fnsl__/p/DgPlEC-kTEp/"
   },
   {
    "osl": "fnsl-regionale-auvergne-rhone-alpes-2027",
@@ -940,7 +520,19 @@
    "conditionsU": "https://www.instagram.com/official_streetlifting/reel/DblHMchsFlI/",
    "weighIn": "Deux choix : 24 h ou 2 h avant la compétition.",
    "weighInU": "https://www.instagram.com/official_streetlifting/reel/DblHMchsFlI/",
-   "instaU": "https://www.instagram.com/official_streetlifting/"
+   "instaU": "https://www.instagram.com/official_streetlifting/",
+   "url": "https://rankings.officialstreetlifting.com/competitions/osl-4-uk",
+   "price": "À partir de 35 £",
+   "regOpen": "2026-12-06",
+   "regClose": "2027-02-27",
+   "inscription": "Créer un compte OSL, puis s’inscrire sur la page de la compétition. Inscriptions ouvertes depuis le 6 décembre 2026.",
+   "news": [
+    {
+     "d": "2026-12-06",
+     "t": "Inscriptions ouvertes depuis le 6 décembre, jusqu’au 27 février 2027. À partir de 35 £.",
+     "u": "https://www.instagram.com/official_streetlifting/reel/DgigviFNgae/"
+    }
+   ]
   },
   {
    "osl": "fnsl-premiers-pas-2027",
@@ -1072,7 +664,12 @@
    "conditionsU": "https://www.instagram.com/official_streetlifting/reel/DblHMchsFlI/",
    "weighIn": "Deux choix : 24 h ou 2 h avant la compétition.",
    "weighInU": "https://www.instagram.com/official_streetlifting/reel/DblHMchsFlI/",
-   "instaU": "https://www.instagram.com/official_streetlifting/"
+   "instaU": "https://www.instagram.com/official_streetlifting/",
+   "url": "https://rankings.officialstreetlifting.com/competitions/osl-5-uk",
+   "price": "À partir de 35 £",
+   "regOpen": "2026-12-06",
+   "regClose": "2027-06-12",
+   "inscription": "Créer un compte OSL, puis s’inscrire sur la page de la compétition. Inscriptions ouvertes depuis le 6 décembre 2026."
   },
   {
    "osl": "fnsl-master-2027",
@@ -1103,7 +700,12 @@
    "conditionsU": "https://www.instagram.com/official_streetlifting/reel/DblHMchsFlI/",
    "weighIn": "Deux choix : 24 h ou 2 h avant la compétition.",
    "weighInU": "https://www.instagram.com/official_streetlifting/reel/DblHMchsFlI/",
-   "instaU": "https://www.instagram.com/official_streetlifting/"
+   "instaU": "https://www.instagram.com/official_streetlifting/",
+   "url": "https://rankings.officialstreetlifting.com/competitions/osl-6-uk",
+   "price": "À partir de 35 £",
+   "regOpen": "2026-12-06",
+   "regClose": "2027-09-11",
+   "inscription": "Créer un compte OSL, puis s’inscrire sur la page de la compétition. Inscriptions ouvertes depuis le 6 décembre 2026."
   },
   {
    "osl": "fnsl-nouvelle-generation-2027",
@@ -1150,7 +752,12 @@
    "conditionsU": "https://www.instagram.com/official_streetlifting/reel/DblHMchsFlI/",
    "weighIn": "Deux choix : 24 h ou 2 h avant la compétition.",
    "weighInU": "https://www.instagram.com/official_streetlifting/reel/DblHMchsFlI/",
-   "instaU": "https://www.instagram.com/official_streetlifting/"
+   "instaU": "https://www.instagram.com/official_streetlifting/",
+   "url": "https://rankings.officialstreetlifting.com/competitions/osl-7-uk",
+   "price": "À partir de 35 £",
+   "regOpen": "2026-12-06",
+   "regClose": "2027-11-20",
+   "inscription": "Créer un compte OSL, puis s’inscrire sur la page de la compétition. Inscriptions ouvertes depuis le 6 décembre 2026."
   },
   {
    "osl": "fnsl-only-dips-2027",
