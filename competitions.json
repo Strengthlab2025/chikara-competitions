@@ -316,12 +316,28 @@
    "url": "https://fnsl.fr/adhesion",
    "city": "Lyon",
    "price": "Adhésion FNSL athlète : 150 €/an (coach : 30 €/an)",
-   "conditions": "Licence FNSL valide obligatoire pour l’année (adhésion athlète). Qualification sur formulaire et vidéos, selon les meilleurs totaux et les places de la catégorie.",
-   "conditionsU": "https://fnsl.fr/reglement",
-   "inscription": "1. Prendre l’adhésion FNSL. 2. Remplir le formulaire de qualification, avec vidéos, quand la FNSL l’annonce. Dates pas encore publiées.",
+   "conditions": "Licence FNSL valide obligatoire (adhésion athlète) et certificat médical valide. Le 1er de chaque catégorie de poids se qualifie pour l’interrégionale FNSL Sud-Est des 1er et 2 mai 2027.",
+   "conditionsU": "https://www.instagram.com/p/DgH83bHCB2P/",
+   "inscription": "Inscriptions closes le 7 décembre 2026 à minuit (formulaire FNSL Sud-Est). 24 athlètes qualifiés, liste publiée le 8 décembre.",
    "results": "En direct dans l’application FinalRep, puis sur OpenStreetlifting après la compétition.",
    "resultsU": "https://app.final-rep.com/",
-   "instaU": "https://www.instagram.com/fnsl__/"
+   "instaU": "https://www.instagram.com/fnsl_sud_est/",
+   "venue": "CrossFit Lyon, Saint-Priest",
+   "venueU": "https://www.instagram.com/p/DgH83bHCB2P/",
+   "regClose": "2026-12-07",
+   "mail": "fnslsudest@gmail.com",
+   "news": [
+    {
+     "d": "2026-11-24",
+     "t": "Inscriptions ouvertes jusqu’au 7 décembre 2026 à minuit. Lieu : CrossFit Lyon, à Saint-Priest. Documents : certificat médical et justificatif d’adhésion FNSL.",
+     "u": "https://www.instagram.com/p/DgH83bHCB2P/"
+    },
+    {
+     "d": "2026-12-08",
+     "t": "Liste des qualifiés publiée : 24 athlètes pour la régionale de Lyon.",
+     "u": "https://www.instagram.com/p/DgslQD1CFGL/"
+    }
+   ]
   },
   {
    "osl": "fnsl-regionale-paca-corse-2027",
@@ -333,12 +349,28 @@
    "url": "https://fnsl.fr/adhesion",
    "city": "Marseille",
    "price": "Adhésion FNSL athlète : 150 €/an (coach : 30 €/an)",
-   "conditions": "Licence FNSL valide obligatoire pour l’année (adhésion athlète). Qualification sur formulaire et vidéos, selon les meilleurs totaux et les places de la catégorie.",
-   "conditionsU": "https://fnsl.fr/reglement",
-   "inscription": "1. Prendre l’adhésion FNSL. 2. Remplir le formulaire de qualification, avec vidéos, quand la FNSL l’annonce. Dates pas encore publiées.",
+   "conditions": "Licence FNSL valide obligatoire (adhésion athlète) et certificat médical valide. Le 1er de chaque catégorie de poids se qualifie pour l’interrégionale FNSL Sud-Est des 1er et 2 mai 2027.",
+   "conditionsU": "https://www.instagram.com/p/DgH83bHCB2P/",
+   "inscription": "Inscriptions closes le 7 décembre 2026 à minuit (formulaire FNSL Sud-Est). 21 athlètes qualifiés, liste publiée le 8 décembre.",
    "results": "En direct dans l’application FinalRep, puis sur OpenStreetlifting après la compétition.",
    "resultsU": "https://app.final-rep.com/",
-   "instaU": "https://www.instagram.com/fnsl__/"
+   "instaU": "https://www.instagram.com/fnsl_sud_est/",
+   "venue": "CrossFit Symbiote, Marseille",
+   "venueU": "https://www.instagram.com/p/DgH83bHCB2P/",
+   "regClose": "2026-12-07",
+   "mail": "fnslsudest@gmail.com",
+   "news": [
+    {
+     "d": "2026-11-24",
+     "t": "Inscriptions ouvertes jusqu’au 7 décembre 2026 à minuit. Lieu : CrossFit Symbiote, à Marseille. Documents : certificat médical et justificatif d’adhésion FNSL.",
+     "u": "https://www.instagram.com/p/DgH83bHCB2P/"
+    },
+    {
+     "d": "2026-12-08",
+     "t": "Liste des qualifiés publiée : 21 athlètes pour la régionale de Marseille.",
+     "u": "https://www.instagram.com/p/DgslQD1CFGL/"
+    }
+   ]
   },
   {
    "osl": "fnsl-regionale-bretagne-normandie-2027",
@@ -470,18 +502,27 @@
    "osl": "fnsl-regionale-nouvelle-aquitaine-2027",
    "name": "FNSL Régionale Nouvelle-Aquitaine",
    "fed": "fnsl",
-   "start": "2027-02-13",
-   "end": "2027-02-14",
+   "start": "2027-02-07",
+   "end": "2027-02-07",
    "country": "FR",
-   "url": "https://fnsl.fr/adhesion",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfJ9JL1tQ8JcXOP9oWXtJdcUEE4WiOIkKnGnpES3dto027iPw/viewform",
    "city": "Bordeaux",
    "price": "Adhésion FNSL athlète : 150 €/an (coach : 30 €/an)",
-   "conditions": "Licence FNSL valide obligatoire pour l’année (adhésion athlète). Qualification sur formulaire et vidéos, selon les meilleurs totaux et les places de la catégorie. Date provisoire selon la FNSL (annonce du 17 août 2026), à confirmer.",
-   "conditionsU": "https://fnsl.fr/reglement",
-   "inscription": "1. Prendre l’adhésion FNSL. 2. Remplir le formulaire de qualification, avec vidéos, quand la FNSL l’annonce. Dates pas encore publiées.",
+   "conditions": "Licence FNSL valide obligatoire (adhésion athlète). Ouverte à tous, débutant ou confirmé : aucun minima requis.",
+   "conditionsU": "https://www.instagram.com/p/DgkA9WksJ0I/",
+   "inscription": "1. Prendre l’adhésion FNSL. 2. S’inscrire et payer avec le formulaire de la FNSL Sud-Ouest (lien dans la présentation de leur compte).",
    "results": "En direct dans l’application FinalRep, puis sur OpenStreetlifting après la compétition.",
    "resultsU": "https://app.final-rep.com/",
-   "instaU": "https://www.instagram.com/fnsl__/"
+   "instaU": "https://www.instagram.com/fnsl_sud_ouest/",
+   "venue": "Eurofitness, Bordeaux",
+   "venueU": "https://www.instagram.com/p/DgkA9WksJ0I/",
+   "news": [
+    {
+     "d": "2026-12-05",
+     "t": "Date officielle : dimanche 7 février 2027 (et non les 13-14 février), à Eurofitness Bordeaux. Ouverte à tous, aucun minima requis.",
+     "u": "https://www.instagram.com/p/DgkA9WksJ0I/"
+    }
+   ]
   },
   {
    "osl": "fnsl-regionale-antilles-guyane-spm-2027",
@@ -513,18 +554,27 @@
    "osl": "fnsl-regionale-occitanie-2027",
    "name": "FNSL Régionale Occitanie",
    "fed": "fnsl",
-   "start": "2027-02-20",
-   "end": "2027-02-21",
+   "start": "2027-02-27",
+   "end": "2027-02-27",
    "country": "FR",
-   "url": "https://fnsl.fr/adhesion",
-   "city": "Montpellier",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfJ9JL1tQ8JcXOP9oWXtJdcUEE4WiOIkKnGnpES3dto027iPw/viewform",
+   "city": "Béziers",
    "price": "Adhésion FNSL athlète : 150 €/an (coach : 30 €/an)",
-   "conditions": "Licence FNSL valide obligatoire pour l’année (adhésion athlète). Qualification sur formulaire et vidéos, selon les meilleurs totaux et les places de la catégorie. Date provisoire selon la FNSL (annonce du 17 août 2026), à confirmer.",
-   "conditionsU": "https://fnsl.fr/reglement",
-   "inscription": "1. Prendre l’adhésion FNSL. 2. Remplir le formulaire de qualification, avec vidéos, quand la FNSL l’annonce. Dates pas encore publiées.",
+   "conditions": "Licence FNSL valide obligatoire (adhésion athlète). Ouverte à tous, débutant ou confirmé : aucun minima requis.",
+   "conditionsU": "https://www.instagram.com/p/Dgj_Cn5MF5S/",
+   "inscription": "1. Prendre l’adhésion FNSL. 2. S’inscrire et payer avec le formulaire de la FNSL Sud-Ouest (lien dans la présentation de leur compte).",
    "results": "En direct dans l’application FinalRep, puis sur OpenStreetlifting après la compétition.",
    "resultsU": "https://app.final-rep.com/",
-   "instaU": "https://www.instagram.com/fnsl__/"
+   "instaU": "https://www.instagram.com/fnsl_sud_ouest/",
+   "venue": "Momentum Gym, 11 rue des Artisans, 34500 Béziers",
+   "venueU": "https://www.instagram.com/p/Dgj_Cn5MF5S/",
+   "news": [
+    {
+     "d": "2026-12-05",
+     "t": "Date et lieu officiels : samedi 27 février 2027 à Béziers (Momentum Gym), et non plus à Montpellier les 20-21 février. Ouverte à tous, aucun minima requis.",
+     "u": "https://www.instagram.com/p/Dgj_Cn5MF5S/"
+    }
+   ]
   },
   {
    "name": "OSL 4 - UK",
