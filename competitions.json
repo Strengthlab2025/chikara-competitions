@@ -1,32 +1,7 @@
 {
  "v": 1,
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "comps": [
-  {
-   "name": "FinalRep ASIAS 26",
-   "fed": "intl",
-   "start": "2026-11-06",
-   "end": "2026-11-08",
-   "city": "Singapour",
-   "country": "SG",
-   "url": "https://app.final-rep.com/",
-   "inscription": "Dans l’application FinalRep. Candidature du 13 au 26 juillet 2026, paiement du 20 juillet au 1er août 2026. Inscriptions terminées.",
-   "price": "160 SGD",
-   "venue": "The Cage, 38 Jln Benaan Kapal, Singapour",
-   "regOpen": "2026-07-13",
-   "regClose": "2026-07-26",
-   "schedule": "Du vendredi au dimanche. Horaires pas encore publiés.",
-   "scheduleU": "https://final-rep.com/asias26/",
-   "conditions": "Sur qualification : les 7 meilleurs de chaque catégorie, avec un total valide sur une compétition qualificative, 2 places par pays et par catégorie au plus.",
-   "conditionsU": "https://final-rep.com/asias26/",
-   "rules": "Règlement FinalRep.",
-   "rulesU": "https://final-rep.com/rulebook/",
-   "weighInU": "https://final-rep.com/asias26/",
-   "results": "Résultats en direct dans l’application FinalRep (compte gratuit).",
-   "resultsU": "https://app.final-rep.com/",
-   "instaU": "https://www.instagram.com/final_rep/",
-   "liveU": "https://www.youtube.com/@FinalRep/streams"
-  },
   {
    "osl": "belgian-streetlifting-championship-2026",
    "name": "Belgian Streetlifting Championship",
