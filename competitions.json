@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-09",
+ "updated": "2026-12-11",
  "comps": [
   {
    "osl": "belgian-streetlifting-championship-2026",
@@ -286,7 +286,7 @@
    "name": "FNSL Régionale Auvergne-Rhône-Alpes",
    "fed": "fnsl",
    "start": "2027-01-09",
-   "end": "2027-01-10",
+   "end": "2027-01-09",
    "country": "FR",
    "url": "https://fnsl.fr/adhesion",
    "city": "Lyon",
@@ -311,6 +311,11 @@
      "d": "2026-12-08",
      "t": "Liste des qualifiés publiée : 24 athlètes pour la régionale de Lyon.",
      "u": "https://www.instagram.com/p/DgslQD1CFGL/"
+    },
+    {
+     "d": "2026-12-10",
+     "t": "Planning publié : la régionale se déroule sur une seule journée, le samedi 9 janvier 2027.",
+     "u": "https://www.instagram.com/p/DgxwubVCPXh/"
     }
    ]
   },
@@ -319,7 +324,7 @@
    "name": "FNSL Régionale PACA-Corse",
    "fed": "fnsl",
    "start": "2027-01-16",
-   "end": "2027-01-17",
+   "end": "2027-01-16",
    "country": "FR",
    "url": "https://fnsl.fr/adhesion",
    "city": "Marseille",
@@ -344,6 +349,11 @@
      "d": "2026-12-08",
      "t": "Liste des qualifiés publiée : 21 athlètes pour la régionale de Marseille.",
      "u": "https://www.instagram.com/p/DgslQD1CFGL/"
+    },
+    {
+     "d": "2026-12-10",
+     "t": "Planning publié : la régionale se déroule sur une seule journée, le samedi 16 janvier 2027.",
+     "u": "https://www.instagram.com/p/DgxwubVCPXh/"
     }
    ]
   },
@@ -368,7 +378,7 @@
    "name": "FNSL Régionale Bourgogne-Franche-Comté",
    "fed": "fnsl",
    "start": "2027-01-30",
-   "end": "2027-01-31",
+   "end": "2027-01-30",
    "country": "FR",
    "url": "https://fnsl.fr/adhesion",
    "price": "Adhésion FNSL athlète : 150 €/an (coach : 30 €/an)",
@@ -377,7 +387,17 @@
    "inscription": "1. Prendre l’adhésion FNSL. 2. Remplir le formulaire de qualification, avec vidéos, quand la FNSL l’annonce. Dates pas encore publiées.",
    "results": "En direct dans l’application FinalRep, puis sur OpenStreetlifting après la compétition.",
    "resultsU": "https://app.final-rep.com/",
-   "instaU": "https://www.instagram.com/fnsl__/"
+   "instaU": "https://www.instagram.com/fnsl_nord_est_/",
+   "city": "Dijon",
+   "venue": "CrossFit Dijon",
+   "venueU": "https://www.instagram.com/p/Dfpf3TmiMp8/",
+   "news": [
+    {
+     "d": "2026-11-12",
+     "t": "Date et lieu annoncés : samedi 30 janvier 2027 au CrossFit Dijon.",
+     "u": "https://www.instagram.com/p/Dfpf3TmiMp8/"
+    }
+   ]
   },
   {
    "osl": "fnsl-regionale-pays-de-la-loire-2027",
@@ -443,7 +463,7 @@
    "osl": "fnsl-regionale-grand-est-2027",
    "name": "FNSL Régionale Grand Est",
    "fed": "fnsl",
-   "start": "2027-02-06",
+   "start": "2027-02-07",
    "end": "2027-02-07",
    "country": "FR",
    "url": "https://fnsl.fr/adhesion",
@@ -454,7 +474,16 @@
    "inscription": "1. Prendre l’adhésion FNSL. 2. Remplir le formulaire de qualification, avec vidéos, quand la FNSL l’annonce. Dates pas encore publiées.",
    "results": "En direct dans l’application FinalRep, puis sur OpenStreetlifting après la compétition.",
    "resultsU": "https://app.final-rep.com/",
-   "instaU": "https://www.instagram.com/fnsl__/"
+   "instaU": "https://www.instagram.com/fnsl_nord_est_/",
+   "venue": "District CrossFit, Mulhouse",
+   "venueU": "https://www.instagram.com/p/DfsDKRmI4e9/",
+   "news": [
+    {
+     "d": "2026-11-13",
+     "t": "Date et lieu annoncés : dimanche 7 février 2027 au District CrossFit, à Mulhouse (première édition).",
+     "u": "https://www.instagram.com/p/DfsDKRmI4e9/"
+    }
+   ]
   },
   {
    "osl": "fnsl-regionale-hauts-de-france-2027",
