@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-14",
+ "updated": "2026-12-16",
  "comps": [
   {
    "osl": "belgian-streetlifting-championship-2026",
@@ -707,6 +707,30 @@
    ]
   },
   {
+   "osl": "fnsl-regionale-hauts-de-france-2027",
+   "name": "FNSL Régionale Hauts-de-France",
+   "fed": "fnsl",
+   "start": "2027-02-06",
+   "end": "2027-02-07",
+   "country": "FR",
+   "url": "https://fnsl.fr/adhesion",
+   "city": "Lille (à confirmer)",
+   "price": "Adhésion FNSL athlète : 150 €/an (coach : 30 €/an)",
+   "conditions": "Licence FNSL valide obligatoire pour l’année (adhésion athlète). Qualification sur formulaire et vidéos, selon les meilleurs totaux et les places de la catégorie.",
+   "conditionsU": "https://fnsl.fr/reglement",
+   "inscription": "1. Prendre l’adhésion FNSL. 2. Remplir le formulaire de qualification, avec vidéos, quand la FNSL l’annonce. Dates pas encore publiées.",
+   "results": "En direct dans l’application FinalRep, puis sur OpenStreetlifting après la compétition.",
+   "resultsU": "https://app.final-rep.com/",
+   "instaU": "https://www.instagram.com/fnsl__/",
+   "news": [
+    {
+     "d": "2026-12-10",
+     "t": "Équipement des régionales : tout est autorisé si la marque est masquée (sauf MPDS, Altius et Tatakai, logo visible). Tenue et matériel conformes au règlement FNSL, sinon pas d’accès au plateau.",
+     "u": "https://www.instagram.com/p/Dgx7RaYkZkO/"
+    }
+   ]
+  },
+  {
    "osl": "fnsl-regionale-grand-est-2027",
    "name": "FNSL Régionale Grand Est",
    "fed": "fnsl",
@@ -730,30 +754,6 @@
      "t": "Date et lieu annoncés : dimanche 7 février 2027 au District CrossFit, à Mulhouse (première édition).",
      "u": "https://www.instagram.com/p/DfsDKRmI4e9/"
     },
-    {
-     "d": "2026-12-10",
-     "t": "Équipement des régionales : tout est autorisé si la marque est masquée (sauf MPDS, Altius et Tatakai, logo visible). Tenue et matériel conformes au règlement FNSL, sinon pas d’accès au plateau.",
-     "u": "https://www.instagram.com/p/Dgx7RaYkZkO/"
-    }
-   ]
-  },
-  {
-   "osl": "fnsl-regionale-hauts-de-france-2027",
-   "name": "FNSL Régionale Hauts-de-France",
-   "fed": "fnsl",
-   "start": "2027-02-06",
-   "end": "2027-02-07",
-   "country": "FR",
-   "url": "https://fnsl.fr/adhesion",
-   "city": "Lille (à confirmer)",
-   "price": "Adhésion FNSL athlète : 150 €/an (coach : 30 €/an)",
-   "conditions": "Licence FNSL valide obligatoire pour l’année (adhésion athlète). Qualification sur formulaire et vidéos, selon les meilleurs totaux et les places de la catégorie.",
-   "conditionsU": "https://fnsl.fr/reglement",
-   "inscription": "1. Prendre l’adhésion FNSL. 2. Remplir le formulaire de qualification, avec vidéos, quand la FNSL l’annonce. Dates pas encore publiées.",
-   "results": "En direct dans l’application FinalRep, puis sur OpenStreetlifting après la compétition.",
-   "resultsU": "https://app.final-rep.com/",
-   "instaU": "https://www.instagram.com/fnsl__/",
-   "news": [
     {
      "d": "2026-12-10",
      "t": "Équipement des régionales : tout est autorisé si la marque est masquée (sauf MPDS, Altius et Tatakai, logo visible). Tenue et matériel conformes au règlement FNSL, sinon pas d’accès au plateau.",
@@ -791,6 +791,16 @@
      "u": "https://www.instagram.com/p/Dgx7RaYkZkO/"
     }
    ]
+  },
+  {
+   "name": "South West Winter Qualifier 2027",
+   "fed": "intl",
+   "start": "2027-02-07",
+   "end": "2027-02-07",
+   "city": "Penryn (à confirmer)",
+   "country": "GB",
+   "inscription": "Organisateur et inscriptions pas encore publiés sur le calendrier consulté.",
+   "conditionsU": "https://www.streetliftings.fr/competions-street-lifting/south-west-winter-qualifier-2027/"
   },
   {
    "osl": "fnsl-regionale-antilles-guyane-spm-2027",
@@ -880,6 +890,16 @@
      "u": "https://www.instagram.com/official_streetlifting/reel/DgigviFNgae/"
     }
    ]
+  },
+  {
+   "name": "London Spring Qualifier 2027",
+   "fed": "intl",
+   "start": "2027-03-13",
+   "end": "2027-03-14",
+   "city": "Londres (à confirmer)",
+   "country": "GB",
+   "inscription": "Organisateur et inscriptions pas encore publiés sur le calendrier consulté.",
+   "conditionsU": "https://www.streetliftings.fr/competions-street-lifting/london-spring-qualifier-2027/"
   },
   {
    "osl": "fnsl-premiers-pas-2027",
