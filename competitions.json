@@ -559,17 +559,17 @@
    "start": "2027-01-30",
    "end": "2027-01-30",
    "country": "FR",
-   "url": "https://fnsl.fr/adhesion",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSf2sbWdoZ2k0tgoI6nLsl1FdKxs7BT-JnJB9SW4_7mlGoUzAg/viewform",
    "price": "Adhésion FNSL athlète : 150 €/an (coach : 30 €/an)",
-   "conditions": "Licence FNSL valide obligatoire pour l’année (adhésion athlète). Qualification sur formulaire et vidéos, selon les meilleurs totaux et les places de la catégorie.",
-   "conditionsU": "https://fnsl.fr/reglement",
-   "inscription": "1. Prendre l’adhésion FNSL. 2. Remplir le formulaire de qualification, avec vidéos, quand la FNSL l’annonce. Dates pas encore publiées.",
+   "conditions": "Licence FNSL 2027 et certificat médical obligatoires.",
+   "conditionsU": "https://www.instagram.com/p/Dg7psq1ovOf/",
+   "inscription": "Inscriptions ouvertes jusqu’au 24 janvier 2027. Formulaire de la FNSL Nord-Est (lien dans la présentation de leur compte).",
    "results": "En direct dans l’application FinalRep, puis sur OpenStreetlifting après la compétition.",
    "resultsU": "https://app.final-rep.com/",
    "instaU": "https://www.instagram.com/fnsl_nord_est_/",
    "city": "Dijon",
-   "venue": "CrossFit Dijon",
-   "venueU": "https://www.instagram.com/p/Dfpf3TmiMp8/",
+   "venue": "CrossFit Dijon, 6 rue de Bastogne, Saint-Apollinaire",
+   "venueU": "https://www.instagram.com/p/Dg7psq1ovOf/",
    "news": [
     {
      "d": "2026-11-12",
@@ -580,8 +580,15 @@
      "d": "2026-12-10",
      "t": "Équipement des régionales : tout est autorisé si la marque est masquée (sauf MPDS, Altius et Tatakai, logo visible). Tenue et matériel conformes au règlement FNSL, sinon pas d’accès au plateau.",
      "u": "https://www.instagram.com/p/Dgx7RaYkZkO/"
+    },
+    {
+     "d": "2026-12-14",
+     "t": "Inscriptions ouvertes jusqu’au 24 janvier 2027.",
+     "u": "https://www.instagram.com/p/Dg7psq1ovOf/"
     }
-   ]
+   ],
+   "regOpen": "2026-12-14",
+   "regClose": "2027-01-24"
   },
   {
    "osl": "fnsl-regionale-pays-de-la-loire-2027",
@@ -638,11 +645,11 @@
    "start": "2027-01-31",
    "end": "2027-01-31",
    "country": "FR",
-   "url": "https://fnsl.fr/adhesion",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSf2sbWdoZ2k0tgoI6nLsl1FdKxs7BT-JnJB9SW4_7mlGoUzAg/viewform",
    "price": "Adhésion FNSL athlète : 150 €/an (coach : 30 €/an)",
-   "conditions": "Licence FNSL valide obligatoire pour l’année (adhésion athlète). Qualification sur formulaire et vidéos, selon les meilleurs totaux et les places de la catégorie.",
-   "conditionsU": "https://fnsl.fr/reglement",
-   "inscription": "1. Prendre l’adhésion FNSL. 2. Remplir le formulaire de qualification, avec vidéos, quand la FNSL l’annonce. Dates pas encore publiées.",
+   "conditions": "Athlètes habitant la zone (Réunion, Mayotte, Pacifique), dès 16 ans (autorisation parentale avant 18 ans). Adhésion FNSL 2027 à régler une fois retenu. Certificat médical de moins de 2 ans le jour J.",
+   "conditionsU": "https://www.instagram.com/p/DhA4ew3iGHe/",
+   "inscription": "Inscriptions ouvertes jusqu’au 17 janvier 2027. Formulaire de la FNSL DOM-TOM (lien dans la présentation de leur compte).",
    "results": "En direct dans l’application FinalRep, puis sur OpenStreetlifting après la compétition.",
    "resultsU": "https://app.final-rep.com/",
    "city": "La Réunion",
@@ -659,8 +666,15 @@
      "d": "2026-12-10",
      "t": "Équipement des régionales : tout est autorisé si la marque est masquée (sauf MPDS, Altius et Tatakai, logo visible). Tenue et matériel conformes au règlement FNSL, sinon pas d’accès au plateau.",
      "u": "https://www.instagram.com/p/Dgx7RaYkZkO/"
+    },
+    {
+     "d": "2026-12-16",
+     "t": "Inscriptions ouvertes jusqu’au 17 janvier 2027.",
+     "u": "https://www.instagram.com/p/DhA4ew3iGHe/"
     }
-   ]
+   ],
+   "regOpen": "2026-12-16",
+   "regClose": "2027-01-17"
   },
   {
    "osl": "fnsl-regionale-hauts-de-france-2027",
@@ -693,12 +707,12 @@
    "start": "2027-02-07",
    "end": "2027-02-07",
    "country": "FR",
-   "url": "https://fnsl.fr/adhesion",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSf2sbWdoZ2k0tgoI6nLsl1FdKxs7BT-JnJB9SW4_7mlGoUzAg/viewform",
    "city": "Mulhouse",
    "price": "Adhésion FNSL athlète : 150 €/an (coach : 30 €/an)",
-   "conditions": "Licence FNSL valide obligatoire pour l’année (adhésion athlète). Qualification sur formulaire et vidéos, selon les meilleurs totaux et les places de la catégorie.",
-   "conditionsU": "https://fnsl.fr/reglement",
-   "inscription": "1. Prendre l’adhésion FNSL. 2. Remplir le formulaire de qualification, avec vidéos, quand la FNSL l’annonce. Dates pas encore publiées.",
+   "conditions": "Athlètes habitant la zone (Grand Est), dès 16 ans (autorisation parentale avant 18 ans). Adhésion FNSL 2027 à régler une fois retenu. Certificat médical de moins de 2 ans le jour J.",
+   "conditionsU": "https://www.instagram.com/p/DhIUexoCNSy/",
+   "inscription": "Inscriptions ouvertes jusqu’au 24 janvier 2027. Formulaire de la FNSL Nord-Est (lien dans la présentation de leur compte).",
    "results": "En direct dans l’application FinalRep, puis sur OpenStreetlifting après la compétition.",
    "resultsU": "https://app.final-rep.com/",
    "instaU": "https://www.instagram.com/fnsl_nord_est_/",
@@ -714,8 +728,15 @@
      "d": "2026-12-10",
      "t": "Équipement des régionales : tout est autorisé si la marque est masquée (sauf MPDS, Altius et Tatakai, logo visible). Tenue et matériel conformes au règlement FNSL, sinon pas d’accès au plateau.",
      "u": "https://www.instagram.com/p/Dgx7RaYkZkO/"
+    },
+    {
+     "d": "2026-12-19",
+     "t": "Inscriptions ouvertes jusqu’au 24 janvier 2027.",
+     "u": "https://www.instagram.com/p/DhIUexoCNSy/"
     }
-   ]
+   ],
+   "regOpen": "2026-12-19",
+   "regClose": "2027-01-24"
   },
   {
    "osl": "fnsl-regionale-nouvelle-aquitaine-2027",
@@ -727,9 +748,9 @@
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSfJ9JL1tQ8JcXOP9oWXtJdcUEE4WiOIkKnGnpES3dto027iPw/viewform",
    "city": "Bordeaux",
    "price": "Adhésion FNSL athlète : 150 €/an (coach : 30 €/an)",
-   "conditions": "Licence FNSL valide obligatoire (adhésion athlète). Ouverte à tous, débutant ou confirmé : aucun minima requis.",
-   "conditionsU": "https://www.instagram.com/p/DgkA9WksJ0I/",
-   "inscription": "1. Prendre l’adhésion FNSL. 2. S’inscrire et payer avec le formulaire de la FNSL Sud-Ouest (lien dans la présentation de leur compte).",
+   "conditions": "Aucun minima requis. Athlètes habitant la zone (Nouvelle-Aquitaine), dès 16 ans (autorisation parentale avant 18 ans). Adhésion FNSL 2027 à régler une fois retenu. Certificat médical de moins de 2 ans le jour J.",
+   "conditionsU": "https://www.instagram.com/p/Dg-T2F6jSxG/",
+   "inscription": "Inscriptions ouvertes jusqu’au 10 janvier 2027. Formulaire de la FNSL Sud-Ouest (lien dans la présentation de leur compte).",
    "results": "En direct dans l’application FinalRep, puis sur OpenStreetlifting après la compétition.",
    "resultsU": "https://app.final-rep.com/",
    "instaU": "https://www.instagram.com/fnsl_sud_ouest/",
@@ -745,8 +766,15 @@
      "d": "2026-12-10",
      "t": "Équipement des régionales : tout est autorisé si la marque est masquée (sauf MPDS, Altius et Tatakai, logo visible). Tenue et matériel conformes au règlement FNSL, sinon pas d’accès au plateau.",
      "u": "https://www.instagram.com/p/Dgx7RaYkZkO/"
+    },
+    {
+     "d": "2026-12-15",
+     "t": "Inscriptions ouvertes jusqu’au 10 janvier 2027.",
+     "u": "https://www.instagram.com/p/Dg-T2F6jSxG/"
     }
-   ]
+   ],
+   "regOpen": "2026-12-15",
+   "regClose": "2027-01-10"
   },
   {
    "name": "South West Winter Qualifier 2027",
@@ -765,11 +793,11 @@
    "start": "2027-02-20",
    "end": "2027-02-21",
    "country": "FR",
-   "url": "https://fnsl.fr/adhesion",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSf2sbWdoZ2k0tgoI6nLsl1FdKxs7BT-JnJB9SW4_7mlGoUzAg/viewform",
    "price": "Adhésion FNSL athlète : 150 €/an (coach : 30 €/an)",
-   "conditions": "Licence FNSL valide obligatoire pour l’année (adhésion athlète). Qualification sur formulaire et vidéos, selon les meilleurs totaux et les places de la catégorie.",
-   "conditionsU": "https://fnsl.fr/reglement",
-   "inscription": "1. Prendre l’adhésion FNSL. 2. Remplir le formulaire de qualification, avec vidéos, quand la FNSL l’annonce. Dates pas encore publiées.",
+   "conditions": "Athlètes habitant la zone (Antilles, Guyane, Saint-Pierre-et-Miquelon), dès 16 ans (autorisation parentale avant 18 ans). Adhésion FNSL 2027 à régler une fois retenu. Certificat médical de moins de 2 ans le jour J.",
+   "conditionsU": "https://www.instagram.com/p/DhJGALyCI_J/",
+   "inscription": "Inscriptions ouvertes jusqu’au 7 février 2027. Formulaire de la FNSL DOM-TOM (lien dans la présentation de leur compte).",
    "results": "En direct dans l’application FinalRep, puis sur OpenStreetlifting après la compétition.",
    "resultsU": "https://app.final-rep.com/",
    "instaU": "https://www.instagram.com/fnsl_dom_tom_/",
@@ -786,8 +814,15 @@
      "d": "2026-12-10",
      "t": "Équipement des régionales : tout est autorisé si la marque est masquée (sauf MPDS, Altius et Tatakai, logo visible). Tenue et matériel conformes au règlement FNSL, sinon pas d’accès au plateau.",
      "u": "https://www.instagram.com/p/Dgx7RaYkZkO/"
+    },
+    {
+     "d": "2026-12-19",
+     "t": "Inscriptions ouvertes jusqu’au 7 février 2027.",
+     "u": "https://www.instagram.com/p/DhJGALyCI_J/"
     }
-   ]
+   ],
+   "regOpen": "2026-12-19",
+   "regClose": "2027-02-07"
   },
   {
    "osl": "fnsl-regionale-occitanie-2027",
@@ -799,9 +834,9 @@
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSfJ9JL1tQ8JcXOP9oWXtJdcUEE4WiOIkKnGnpES3dto027iPw/viewform",
    "city": "Béziers",
    "price": "Adhésion FNSL athlète : 150 €/an (coach : 30 €/an)",
-   "conditions": "Licence FNSL valide obligatoire (adhésion athlète). Ouverte à tous, débutant ou confirmé : aucun minima requis.",
-   "conditionsU": "https://www.instagram.com/p/Dgj_Cn5MF5S/",
-   "inscription": "1. Prendre l’adhésion FNSL. 2. S’inscrire et payer avec le formulaire de la FNSL Sud-Ouest (lien dans la présentation de leur compte).",
+   "conditions": "Aucun minima requis. Athlètes habitant la zone (Occitanie), dès 16 ans (autorisation parentale avant 18 ans). Adhésion FNSL 2027 à régler une fois retenu. Certificat médical de moins de 2 ans le jour J.",
+   "conditionsU": "https://www.instagram.com/p/Dg-MijTDaSD/",
+   "inscription": "Inscriptions ouvertes jusqu’au 1er janvier 2027. Formulaire de la FNSL Sud-Ouest (lien dans la présentation de leur compte).",
    "results": "En direct dans l’application FinalRep, puis sur OpenStreetlifting après la compétition.",
    "resultsU": "https://app.final-rep.com/",
    "instaU": "https://www.instagram.com/fnsl_sud_ouest/",
@@ -817,8 +852,15 @@
      "d": "2026-12-10",
      "t": "Équipement des régionales : tout est autorisé si la marque est masquée (sauf MPDS, Altius et Tatakai, logo visible). Tenue et matériel conformes au règlement FNSL, sinon pas d’accès au plateau.",
      "u": "https://www.instagram.com/p/Dgx7RaYkZkO/"
+    },
+    {
+     "d": "2026-12-15",
+     "t": "Inscriptions ouvertes jusqu’au 1er janvier 2027.",
+     "u": "https://www.instagram.com/p/Dg-MijTDaSD/"
     }
-   ]
+   ],
+   "regOpen": "2026-12-15",
+   "regClose": "2027-01-01"
   },
   {
    "name": "OSL 4 - UK",
@@ -831,8 +873,8 @@
    "venueU": "https://www.instagram.com/official_streetlifting/reel/DblHMchsFlI/",
    "conditions": "Ouverte à tous les pays. Au choix : 1, 2 ou 3 mouvements, ou All4.",
    "conditionsU": "https://www.instagram.com/official_streetlifting/reel/DblHMchsFlI/",
-   "weighIn": "Deux choix : 24 h ou 2 h avant la compétition.",
-   "weighInU": "https://www.instagram.com/official_streetlifting/reel/DblHMchsFlI/",
+   "weighIn": "Deux choix : 24 h avant (vendredi 12 mars à 16 h) ou 2 h avant la compétition.",
+   "weighInU": "https://www.instagram.com/official_streetlifting/reel/DhK9oBbNxlc/",
    "instaU": "https://www.instagram.com/official_streetlifting/",
    "url": "https://rankings.officialstreetlifting.com/competitions/osl-4-uk",
    "price": "À partir de 35 £",
@@ -844,8 +886,15 @@
      "d": "2026-12-06",
      "t": "Inscriptions ouvertes depuis le 6 décembre, jusqu’au 27 février 2027. À partir de 35 £.",
      "u": "https://www.instagram.com/official_streetlifting/reel/DgigviFNgae/"
+    },
+    {
+     "d": "2026-12-20",
+     "t": "Horaires annoncés : début le samedi 13 mars à 16 h, pesée possible le vendredi 12 mars à 16 h.",
+     "u": "https://www.instagram.com/official_streetlifting/reel/DhK9oBbNxlc/"
     }
-   ]
+   ],
+   "schedule": "Samedi 13 mars, début à 16 h.",
+   "scheduleU": "https://www.instagram.com/official_streetlifting/reel/DhK9oBbNxlc/"
   },
   {
    "name": "London Spring Qualifier 2027",
@@ -1009,6 +1058,29 @@
    "results": "En direct dans l’application FinalRep, puis sur OpenStreetlifting après la compétition.",
    "resultsU": "https://app.final-rep.com/",
    "instaU": "https://www.instagram.com/fnsl__/"
+  },
+  {
+   "name": "FinalRep Worlds 2027",
+   "fed": "intl",
+   "start": "2027-09-19",
+   "end": "2027-09-25",
+   "city": "Sint-Lievens-Houtem",
+   "country": "BE",
+   "venue": "Cultuurcentrum De Fabriek, Sint-Lievens-Houtem",
+   "venueU": "https://www.instagram.com/p/Dg-n1AWCP0o/",
+   "regOpen": "2027-06-14",
+   "regClose": "2027-06-27",
+   "conditions": "Il faut passer par un qualificatif FinalRep 2027 ; le premier fixe la catégorie et la nationalité. 12 athlètes par catégorie, 2 au plus par pays.",
+   "conditionsU": "https://www.instagram.com/p/Dg-n1AWCP0o/",
+   "inscription": "Inscriptions aux Mondiaux du 14 au 27 juin 2027.",
+   "instaU": "https://www.instagram.com/final_rep/",
+   "news": [
+    {
+     "d": "2026-12-14",
+     "t": "Mondiaux FinalRep 2027 annoncés : du 19 au 25 septembre 2027 à Sint-Lievens-Houtem, près de Bruxelles.",
+     "u": "https://www.instagram.com/p/Dg-n1AWCP0o/"
+    }
+   ]
   },
   {
    "name": "OSL 6 - UK",
