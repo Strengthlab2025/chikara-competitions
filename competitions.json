@@ -1,90 +1,7 @@
 {
  "v": 1,
- "updated": "2026-12-21",
+ "updated": "2026-12-23",
  "comps": [
-  {
-   "name": "Czech Nationals & Eastern European Championships",
-   "fed": "intl",
-   "start": "2026-11-21",
-   "end": "2026-11-22",
-   "city": "Brno",
-   "country": "CZ",
-   "clear": [
-    "url"
-   ],
-   "results": "Classement à retrouver après la compétition.",
-   "resultsU": "https://www.streetliftings.fr/competions-street-lifting/czech-nationals-eastern-european-championships-2026/",
-   "venue": "Parc des expositions de Brno, festival Life!",
-   "regClose": "2026-11-01",
-   "inscription": "Sur GymSpace.pro, lien dans la présentation du compte Instagram @czechstreetlifting.",
-   "conditions": "Formats : All4, Pull & Dip. Pays invités pour le titre d’Europe de l’Est : Tchéquie, Slovaquie, Pologne, Hongrie, Ukraine, Lettonie, Lituanie, Estonie, Russie, Biélorussie. Les autres pays concourent seulement pour le classement général.",
-   "conditionsU": "https://www.instagram.com/czechstreetlifting/p/DcTicjXMspa/",
-   "instaU": "https://www.instagram.com/czechstreetlifting/",
-   "schedule": "Samedi 21 : ouverture 9 h 10. All4 de 9 h 15 à 13 h 15 (hommes -66, -101 puis -94 kg), puis de 14 h à 18 h (hommes -73 kg, femmes -57, -63, -70 et +70 kg). Dimanche 22 : All4 de 9 h 15 à 13 h 15 (hommes -80, -87, -101 et +101 kg), puis Pull & Dip de 14 h à 17 h (toutes les autres catégories). Fin vers 17 h 30.",
-   "scheduleU": "https://www.instagram.com/czechstreetlifting/p/DfsBnWbiJ_5/"
-  },
-  {
-   "name": "FinalRep AMERICAS 26",
-   "fed": "intl",
-   "start": "2026-11-21",
-   "end": "2026-11-22",
-   "city": "Divinópolis",
-   "country": "BR",
-   "url": "https://app.final-rep.com/",
-   "liveU": "https://www.youtube.com/@FinalRep",
-   "inscription": "Dans l’application FinalRep. Candidature du 3 au 16 août 2026, paiement du 3 au 22 août 2026. Inscriptions terminées.",
-   "venue": "Kavera Cross, Av. Paraná 3471, Divinópolis (Brésil)",
-   "regOpen": "2026-08-03",
-   "regClose": "2026-08-16",
-   "schedule": "21 et 22 novembre, de 9 h à 18 h. Samedi : hommes -66 et -73 kg, puis hommes -87 et +101 kg avec femmes -52 et -63 kg. Dimanche : hommes -80 kg avec femmes -57 kg, puis hommes -94 et -101 kg avec femmes -70 kg.",
-   "scheduleU": "https://www.instagram.com/brasil.streetlifting/p/DfnTPbCAO21/",
-   "conditions": "Sur qualification : les 7 meilleurs de chaque catégorie, avec un total valide sur une compétition qualificative, 2 places par pays et par catégorie au plus.",
-   "conditionsU": "https://final-rep.com/americs26/",
-   "rules": "Règlement FinalRep.",
-   "rulesU": "https://final-rep.com/rulebook/",
-   "weighInU": "https://final-rep.com/americs26/",
-   "results": "Résultats en direct dans l’application FinalRep (compte gratuit).",
-   "resultsU": "https://app.final-rep.com/",
-   "price": "100 €",
-   "instaU": "https://www.instagram.com/final_rep/"
-  },
-  {
-   "name": "4LIFT x FNSL 2026 – Plateau Open",
-   "fed": "open",
-   "start": "2026-11-21",
-   "end": "2026-11-22",
-   "city": "Épagny (près d’Annecy)",
-   "country": "FR",
-   "venue": "OSKY CrossFit, 130 impasse des Lys, Épagny (écrit aussi OSKI)",
-   "venueU": "https://www.instagram.com/4lift_sl/p/Ddly3MuDaFQ/",
-   "url": "https://www.helloasso.com/associations/annecy-street-event/evenements/4lift-2026-plateau-open",
-   "regOpen": "2026-09-04",
-   "regClose": "2026-10-03",
-   "price": "80 € (Open) ; Plateau Élite gratuit, inclus avec la licence FNSL",
-   "inscription": "Inscriptions fermées : ouvertes du 4 septembre au 3 octobre, premier arrivé, premier servi. Open : ouvert à tous, 40 places Hommes, 10 places Femmes, sur HelloAsso. Les places Hommes sont parties très vite. Le 16 novembre, la page HelloAsso affichait encore l’Open Femme comme disponible : à confirmer à 4lift.contact@gmail.com. Élite : réservé au circuit FNSL Élite 2026, candidatures du 1er au 30 août. Masters : réservé aux 35 ans et plus, sur sélection FNSL.",
-   "schedule": "Samedi (horaires modifiés le 6 novembre). Masters FNSL : pesée, réglages et accueil 9 h-9 h 30, échauffement et briefing 9 h 30-10 h 15, début 10 h 15, fin prévue 13 h 35. Élite FNSL et Open Femmes : pesée, réglages et accueil 12 h-13 h, accès à l’échauffement 14 h 30, début 15 h, fin prévue 18 h 30. Dimanche. Groupe 3, -66, -73 et +87 kg : pesée 6 h-7 h, échauffement 7 h, briefing 7 h 30, début 8 h, fin 13 h 30. Groupe 4, -80 kg (groupe B puis A) et -87 kg : pesée 12 h-13 h, échauffement 13 h, prise de réglage 13 h 30, briefing 14 h, début 14 h 15, fin 19 h 30, podium 19 h 45, fin de journée 20 h 15. Dimanche inchangé.",
-   "scheduleU": "https://www.instagram.com/4lift_sl/p/DfZwGEVNkid/",
-   "weighIn": "Samedi : Masters 9 h-9 h 30 ; Élite et Open Femmes 12 h-13 h (horaires modifiés le 6 novembre). Dimanche : -66, -73 et +87 kg 6 h-7 h ; -80 et -87 kg 12 h-13 h. Horaires prévisionnels.",
-   "weighInU": "https://www.instagram.com/4lift_sl/p/DfZwGEVNkid/",
-   "conditions": "Organisé par 4LIFT avec la FNSL. Open classé par catégories, Élite classé au RIS sans catégorie de poids. Cette édition ne qualifie pour aucune compétition FNSL en 2027.",
-   "conditionsU": "https://www.instagram.com/fnsl__/p/DbVwtxIAiu3/",
-   "rules": "Règlement FNSL.",
-   "rulesU": "https://fnsl.fr/reglement",
-   "news": [
-    {
-     "d": "2026-09-22",
-     "t": "Changement de lieu : la compétition quitte Lyon pour Épagny, près d’Annecy. En cas d’annulation à cause de ce changement, remboursement sur demande à 4lift.contact@gmail.com.",
-     "u": "https://www.instagram.com/4lift_sl/p/DdlQun6Dbvq/"
-    },
-    {
-     "d": "2026-11-06",
-     "t": "Nouveaux horaires du samedi 21 novembre : Masters de 10 h 15 à 13 h 35 (pesée 9 h-9 h 30) ; Élite et Open Femmes de 15 h à 18 h 30 (pesée 12 h-13 h). Dimanche inchangé.",
-     "u": "https://www.instagram.com/4lift_sl/p/DfZwGEVNkid/"
-    }
-   ],
-   "mail": "4lift.contact@gmail.com",
-   "instaU": "https://www.instagram.com/4lift_sl/"
-  },
   {
    "name": "Balkan Championship",
    "regState": "closed",
@@ -921,6 +838,19 @@
    "results": "En direct dans l’application FinalRep, puis sur OpenStreetlifting après la compétition.",
    "resultsU": "https://app.final-rep.com/",
    "instaU": "https://www.instagram.com/fnsl__/"
+  },
+  {
+   "name": "Peru National 2027",
+   "fed": "intl",
+   "start": "2027-04-25",
+   "end": "2027-04-25",
+   "city": "Lima",
+   "country": "PE",
+   "clear": [
+    "url"
+   ],
+   "inscription": "Pas de page d’inscription publiée pour l’instant. Compétition de street lifting (One Rep Max), listée sur streetliftings.fr.",
+   "resultsU": "https://www.streetliftings.fr/competions-street-lifting/peru-national-2027/"
   },
   {
    "osl": "fnsl-interregionale-sud-est-2027",
