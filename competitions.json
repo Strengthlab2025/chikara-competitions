@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-23",
+ "updated": "2026-12-28",
  "comps": [
   {
    "name": "Balkan Championship",
@@ -868,6 +868,19 @@
    "results": "En direct dans l’application FinalRep, puis sur OpenStreetlifting après la compétition.",
    "resultsU": "https://app.final-rep.com/",
    "instaU": "https://www.instagram.com/fnsl__/"
+  },
+  {
+   "name": "FinalRep Spanish Open 2027",
+   "fed": "intl",
+   "start": "2027-05-01",
+   "end": "2027-05-02",
+   "city": "Guadalajara (à confirmer)",
+   "country": "ES",
+   "clear": [
+    "url"
+   ],
+   "inscription": "Pas de page d’inscription publiée pour l’instant. Compétition annoncée au calendrier de streetliftings.fr comme qualificative pour les Mondiaux 2027 ; pas encore sur le site FinalRep.",
+   "resultsU": "https://www.streetliftings.fr/competions-street-lifting/finalrep-spanish-open-2027-worlds-2027-qualifier/"
   },
   {
    "osl": "fnsl-interregionale-grand-ouest-2027",
