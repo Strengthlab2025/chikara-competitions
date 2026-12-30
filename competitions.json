@@ -1,28 +1,7 @@
 {
  "v": 1,
- "updated": "2026-12-28",
+ "updated": "2026-12-30",
  "comps": [
-  {
-   "name": "Balkan Championship",
-   "regState": "closed",
-   "fed": "intl",
-   "start": "2026-11-28",
-   "end": "2026-11-29",
-   "city": "Kranj",
-   "country": "SI",
-   "clear": [
-    "url"
-   ],
-   "results": "Classement à retrouver après la compétition.",
-   "resultsU": "https://www.streetliftings.fr/competions-street-lifting/balkan-championship-2026/",
-   "venue": "Mega center, Kranj",
-   "inscription": "Ouvertes le 24 août 2026. La liste des concurrents est publiée depuis le 4 novembre 2026.",
-   "conditions": "Règlement FinalRep. Pays : Slovénie, Croatie, Bosnie-Herzégovine, Serbie, Monténégro, Macédoine, Albanie, Bulgarie, Grèce, Roumanie, Turquie.",
-   "conditionsU": "https://www.instagram.com/streetworkoutslovenija/p/DbShMa5jDu3/",
-   "schedule": "L’organisateur annonce la compétition le dimanche 29 novembre, de 8 h à 18 h, au Megacenter de Kranj.",
-   "scheduleU": "https://www.instagram.com/streetworkoutslovenija/p/DfZy_agxKk-/",
-   "instaU": "https://www.instagram.com/streetworkoutslovenija/"
-  },
   {
    "osl": "machbar-maxout-competition-2026",
    "name": "Machbar Maxout Competition",
@@ -949,6 +928,16 @@
    "results": "En direct dans l’application FinalRep, puis sur OpenStreetlifting après la compétition.",
    "resultsU": "https://app.final-rep.com/",
    "instaU": "https://www.instagram.com/fnsl__/"
+  },
+  {
+   "name": "Balkan Open Qualifier 2027",
+   "fed": "intl",
+   "start": "2027-06-05",
+   "end": "2027-06-06",
+   "city": "Kranj (à confirmer)",
+   "country": "SI",
+   "results": "Classements publiés sur streetliftings.fr après la compétition.",
+   "resultsU": "https://www.streetliftings.fr/competions-street-lifting/balkan-open-qualifier-2027/"
   },
   {
    "osl": "fnsl-elite-2027",
