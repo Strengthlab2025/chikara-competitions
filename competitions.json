@@ -1,17 +1,7 @@
 {
  "v": 1,
- "updated": "2026-12-30",
+ "updated": "2027-01-01",
  "comps": [
-  {
-   "osl": "machbar-maxout-competition-2026",
-   "name": "Machbar Maxout Competition",
-   "fed": "intl",
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "city": "Enger",
-   "country": "DE",
-   "venue": "MACHBAR Enger"
-  },
   {
    "name": "FNSL MU/DIPS ONLY",
    "fed": "fnsl",
@@ -877,6 +867,19 @@
    "results": "En direct dans l’application FinalRep, puis sur OpenStreetlifting après la compétition.",
    "resultsU": "https://app.final-rep.com/",
    "instaU": "https://www.instagram.com/fnsl__/"
+  },
+  {
+   "name": "FinalRep Australian Open 2027",
+   "fed": "intl",
+   "start": "2027-05-08",
+   "end": "2027-05-09",
+   "city": "Melbourne (à confirmer)",
+   "country": "AU",
+   "clear": [
+    "url"
+   ],
+   "inscription": "Pas de page d’inscription publiée pour l’instant. Compétition vue au calendrier de streetliftings.fr ; pas encore annoncée sur le site FinalRep.",
+   "resultsU": "https://www.streetliftings.fr/competions-street-lifting/finalrep-australian-open-2027/"
   },
   {
    "osl": "fnsl-interregionale-centre-2027",
